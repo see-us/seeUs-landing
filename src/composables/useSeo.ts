@@ -11,12 +11,15 @@ export function useSeo(options: {
   type?: MaybeRef<string>
   url?: MaybeRef<string>
   canonical?: MaybeRef<string>
-  jsonLd?: MaybeRef<Record<string, any> | undefined>
+  locale?: MaybeRef<string>
+  lang?: MaybeRef<string>
+  jsonLd?: MaybeRef<Record<string, any> | any[] | undefined>
   openGraph?: MaybeRef<any>
   twitter?: MaybeRef<any>
 }) {
   const head: UseHeadOptions = {
     title: options.title,
+    htmlAttrs: options.lang ? { lang: options.lang } : undefined,
     meta: [
       { name: 'description', content: options.description },
       { name: 'twitter:title', content: options.title },
@@ -25,7 +28,7 @@ export function useSeo(options: {
       { name: 'og:title', content: options.title },
       { name: 'og:description', content: options.description },
       { name: 'og:type', content: options.type ?? 'website' },
-      { name: 'og:locale', content: 'en_US' },
+      { name: 'og:locale', content: options.locale ?? 'en_US' },
     ],
   }
 

@@ -1,12 +1,13 @@
 {
   "common": {
+    "home": "Inicio",
+    "loading": "Cargando...",
+    "error": "Ocurrió un error inesperado.",
+    "processing": "Procesando...",
+    "active": "Activo",
+    "retry": "Intentar de nuevo",
     "more": "Más",
     "close": "Cerrar"
-  },
-  "intro": {
-    "title": "Bem-vindo ao SeeUs",
-    "subtitle": "Sua plataforma de descoberta de filmes e séries",
-    "cta": "Começar"
   },
   "movies": {
     "title": "Filmes",
@@ -39,7 +40,6 @@
     "serverSleeping": "Nosso servidor tirou uma soneca 😴",
     "serverSleepingDescription": "Clique no botão abaixo para acordá-lo e tentar novamente.",
     "wakeServer": "Acordar servidor",
-    "searchResults": "{count} resultados para \"{query}\"",
     "totalResults": "{count} séries"
   },
   "user": {
@@ -96,21 +96,275 @@
     }
   },
   "about": {
-    "title": "Sobre nosotros",
-    "sections": {
-      "mission": "Nuestra misión",
-      "vision": "Nuestra visión",
-      "values": "Nuestros valores",
-      "team": "Nuestro equipo",
-      "careers": "Carreiras",
-      "press": "Prensa",
-      "blog": "Blog",
-      "contact": "Contacto",
-      "faq": "Preguntas frecuentes",
-      "terms": "Términos y condiciones",
-      "privacy": "Política de privacidade",
-      "accessibility": "Accesibilidad",
-      "languages": "Idiomas: en, es, pt-BR"
+    "seo": {
+      "title": "Sobre SeeUs | SeeUs",
+      "description": "Descubre qué es SeeUs, cómo funciona hoy, qué está planificado y cómo el proyecto maneja la privacidad, las decisiones del roadmap, la comunidad y las limitaciones del producto."
+    },
+    "hero": {
+      "title": "Sobre SeeUs",
+      "subtitle": "SeeUs es un rastreador de películas y series construido sobre una premisa simple: lo que ves, y lo que opinas sobre ello, es tuyo. Lo estamos construyendo de forma independiente, sin publicidad ni seguimiento conductual. Esta página es la versión extendida de esa declaración: quiénes somos, cómo empezó el proyecto, qué hemos lanzado hasta ahora y hacia dónde vamos."
+    },
+    "story": {
+      "title": "Nuestra historia",
+      "blocks": [
+        {
+          "heading": "Cómo empezó la idea",
+          "body": "Seguimos perdiendo el hilo. Una película vista en un vuelo, una serie que un amigo recomendó en la cena, el siguiente episodio de una temporada que nunca terminamos: dispersos entre servicios, apps de notas y la memoria. Los rastreadores existentes o estaban llenos de anuncios, o estaban atados a una sola plataforma, o estaban construidos para todos y para nadie. El problema no era la falta de herramientas. Era la falta de herramientas que respetaran a quien las usa."
+        },
+        {
+          "heading": "Construyendo de forma independiente",
+          "body": "SeeUs es un proyecto independiente. No está respaldado por una empresa de medios, una red publicitaria ni un fondo de capital de riesgo. Pagamos nuestra propia infraestructura, definimos nuestro propio roadmap y respondemos por nuestros propios errores. Esa independencia no es una posición de marketing. Es la única forma que conocemos de mantener un producto honesto: cuando no hay presión para vender tu atención, no hay razón estructural para comprometerla."
+        },
+        {
+          "heading": "La primera versión funcional",
+          "body": "La primera versión de SeeUs hacía una sola cosa: te permitía marcar una película o serie como vista. Sin calificaciones, sin grafo social, sin calendario. Una sola lista, tuya, guardada en tu cuenta. Eso bastó para saber que la idea valía la pena construirla. La <a href=\"/\">página de inicio</a> muestra ahora en qué se ha convertido el producto desde entonces. Escribimos sobre los cambios a medida que se lanzan en el <a href=\"/blog\">blog</a>."
+        }
+      ]
+    },
+    "why": {
+      "title": "Por qué existe SeeUs",
+      "subtitle": "Un rastreador de películas privado construido en torno a lo que faltaba en la forma en que vemos y recordamos lo que vimos.",
+      "blocks": [
+        {
+          "heading": "El problema con el que nos topamos una y otra vez",
+          "body": "Mantener un historial de visionado significativo no debería ser difícil. En la práctica, lo es. Una película vista en un vuelo termina en una app de notas. Una serie recomendada por un amigo se agrega a una lista que nadie revisa. El siguiente episodio de una temporada que queríamos terminar simplemente desaparece, porque ningún lugar lo recuerda. Con el año, lo que realmente vimos queda fragmentado entre servicios, hojas de cálculo y la memoria, y el registro significativo de ello se pierde."
+        },
+        {
+          "heading": "Lo que faltaba",
+          "body": "Lo que queríamos era simple: un lugar unificado para rastrear películas y series, un calendario para organizar lo que planeábamos ver después, interacción social sin el ruido de un feed impulsado por anuncios, y control real sobre nuestros propios datos. Queríamos un rastreo personal de películas que siguiera siendo personal: una alternativa privada a las apps de rastreo que integran unidades publicitarias en la experiencia."
+        },
+        {
+          "heading": "El principio que elegimos",
+          "body": "El principio que adoptamos es el que sigue guiando lo que construimos: lo que registras sobre lo que ves debe permanecer bajo tu control. SeeUs no vende datos personales. No hay perfilado conductual ni seguimiento entre sitios. Puedes leer los compromisos completos en la sección de <a href=\"/about#about-privacy\">Privacidad y seguridad</a>, y cómo moldean lo que construiremos y lo que no."
+        }
+      ]
+    },
+    "mission": {
+      "title": "Misión",
+      "subtitle": "Dar a las personas un lugar privado y sin anuncios para rastrear las películas y series que ven, y construir ese producto de una manera que respete a quienes lo usan más que los incentivos que lo rodean.",
+      "blocks": [
+        {
+          "statement": true,
+          "body": "Construimos SeeUs para que lo que alguien ve, y lo que opina sobre ello, siga siendo suyo. Esa misión moldea tres compromisos que usamos para decidir qué construir después y qué dejar en paz."
+        },
+        {
+          "heading": "Construir para el uso real",
+          "body": "Una función pertenece a SeeUs cuando resuelve una parte real del rastreo de lo que ves, no cuando infla una lista de notas de lanzamiento o mueve una métrica de interacción. Para contexto sobre hacia dónde vamos, consulta la sección de <a href=\"/about#about-vision\">Visión</a>."
+        },
+        {
+          "heading": "Mantener los datos personales bajo control del usuario",
+          "body": "Tu historial de visionado es personal, y debería seguir siéndolo. SeeUs no vende datos personales, no ejecuta perfilado conductual y no coloca seguimiento entre sitios. Ese compromiso es el mismo que está detrás de la lista más larga de especificaciones en la sección de <a href=\"/about#about-privacy\">Privacidad y seguridad</a>."
+        },
+        {
+          "heading": "Explicar qué cambiamos y por qué",
+          "body": "Las decisiones de producto no siempre son obvias desde fuera, así que cuando cambiamos algo que afecta el uso de SeeUs, escribimos sobre ello. Las actualizaciones de desarrollo y el razonamiento detrás de los cambios de producto viven en el <a href=\"/blog\">Blog</a>."
+        }
+      ]
+    },
+    "vision": {
+      "title": "Visión",
+      "subtitle": "Hacia dónde queremos que apunte SeeUs a largo plazo, y las líneas que no pretendemos cruzar.",
+      "blocks": [
+        {
+          "heading": "Hacia dónde vamos",
+          "body": "Queremos que SeeUs se convierta en un registro personal estable de lo que alguien ve, disponible donde sea que lo vea. Eso significa una experiencia que se mantenga sólida entre dispositivos, funciones sociales que permitan compartir el historial sin convertirlo en una puesta en escena, herramientas de calendario y organización más profundas, y un producto que mantenga el rastreo en el centro. Consulta las funciones en la <a href=\"/#features\">página de inicio</a> para ver qué existe hoy."
+        },
+        {
+          "heading": "Lo que no construiremos",
+          "body": "Algunas direcciones están fuera de la mesa a propósito. No estamos construyendo una red publicitaria. No estamos licenciantado contenido ni convirtiendo SeeUs en un servicio de streaming. No vendemos datos conductuales, y un motor de recomendaciones cuyo trabajo principal sea monetizar el comportamiento de las personas no es el tipo de seguimiento que queremos hacer."
+        },
+        {
+          "heading": "Cómo mediremos el éxito",
+          "body": "Juzgamos la dirección según si las personas siguen usando SeeUs con el tiempo, no según números crudos de actividad. La exportación voluntaria y el control real sobre su propio registro son parte del objetivo, no una ocurrencia tardía. El trabajo concreto hacia esa dirección vive en el <a href=\"/about#about-roadmap\">Roadmap de desarrollo</a>."
+        }
+      ]
+    },
+    "technologies": {
+      "title": "Tecnologías",
+      "subtitle": "El stack detrás de SeeUs, elegido por su mantenibilidad a largo plazo, una pequeña huella de contribución y un runtime que se mantiene ligero en el dispositivo.",
+      "items": [
+        {
+          "name": "Vue 3 + TypeScript",
+          "description": "El frontend está escrito en Vue 3 con la Composition API y TypeScript de extremo a extremo. La verificación de tipos se ejecuta como parte del build de Vite, de modo que los errores de tipo detienen el build en lugar de colarse hasta el runtime."
+        },
+        {
+          "name": "Vite",
+          "description": "Vite impulsa el desarrollo local y el build de producción. El servidor de desarrollo mantiene la iteración rápida, y el bundle construido es lo que se despliega en Vercel."
+        },
+        {
+          "name": "vue-router",
+          "description": "El enrutamiento del lado del cliente es manejado por vue-router. La mayoría de las rutas son estáticas, y unas pocas rutas dinámicas se declaran explícitamente para que no puedan ser ocultadas por segmentos catch-all."
+        },
+        {
+          "name": "vue-i18n",
+          "description": "El texto de la interfaz vive en archivos de locale de vue-i18n para inglés, español y portugués, incluyendo el texto extendido de esta página Sobre."
+        },
+        {
+          "name": "@unhead/vue",
+          "description": "El título de la página y las metaetiquetas se gestionan con @unhead/vue para que cada ruta pueda configurar el head del documento sin competir con el router."
+        },
+        {
+          "name": "Supabase (Postgres)",
+          "description": "El frontend se comunica con Supabase a través de @supabase/supabase-js. Los datos de autenticación, blog y comentarios usan servicios de Supabase; no hay una API personalizada en este repositorio de frontend."
+        }
+      ]
+    },
+    "how": {
+      "title": "Cómo funciona SeeUs",
+      "subtitle": "Esta sección describe lo que SeeUs hace hoy, basado en lo que realmente está en funcionamiento. La <a href=\"/#features\">visión general de funciones en la página de inicio</a> describe hacia dónde trabajamos; <a href=\"/about#about-technologies\">las tecnologías detrás de SeeUs</a> se tratan por separado.",
+      "blocks": [
+        {
+          "heading": "Las cinco cosas que SeeUs realmente hace",
+          "body": "Agrupamos la funcionalidad actual en cinco áreas. Algunas están lanzadas, otras existen solo como texto de la página de inicio mientras las construimos."
+        },
+        {
+          "heading": "Descubrimiento",
+          "body": "Puedes explorar una cuadrícula curada de títulos populares y mejor calificados en la <a href=\"/movies\">página de películas</a> y abrir cualquier título para una página de detalle con póster, sinopsis, géneros, año, duración y una calificación agregada. El descubrimiento hoy es explorar y detalle: no hay campo de búsqueda, no hay filtros y no hay motor de recomendaciones. La tarjeta de la página de inicio lo llama \"Descubrimiento inteligente\"; la capa inteligente aún no está construida."
+        },
+        {
+          "heading": "Seguimiento",
+          "body": "El seguimiento es el área más descrita en nuestro texto de marketing y la menos implementada en el código. Actualmente no hay lista de seguimiento, ni control de \"marcar como visto\", ni selector de estado de visionado. Este es el próximo gran trabajo en el roadmap."
+        },
+        {
+          "heading": "Social",
+          "body": "La única superficie social hoy es el hilo de comentarios debajo de las <a href=\"/blog\">publicaciones del blog</a>: leer y escribir comentarios, responder y mencionar a otros lectores. No hay perfiles de usuario, ni grafo de seguidores, ni listas de seguimiento compartidas."
+        },
+        {
+          "heading": "Calendario",
+          "body": "No hay una función de calendario en el repositorio: ninguna página, ruta o componente de calendario. La tarjeta de la página de inicio describe un \"Calendario de estrenos\" con alertas de premier; eso es lenguaje de roadmap, no una capacidad lanzada."
+        },
+        {
+          "heading": "Calificaciones",
+          "body": "Las páginas de películas muestran un único puntaje agregado de TMDB, mostrado como calificación de estrellas sobre diez con el conteo de votos. No hay un sistema de calificaciones enviado por usuarios, ni texto de reseña, ni agregación de IMDb, Rotten Tomatoes o Metacritic, a pesar de que la tarjeta de la página de inicio describe lo segundo."
+        },
+        {
+          "heading": "El modelo de datos en lenguaje claro",
+          "body": "Dado que el seguimiento y las calificaciones de usuario aún no están lanzados, los datos por usuario que SeeUs almacena hoy se limitan a los comentarios del blog: identidad, nombre para mostrar, semilla de avatar, respuestas y menciones. Los metadatos de películas y series se leen de TMDB a través de la capa de datos de la app y no son creados por ti. SeeUs no aloja, transmite ni almacena video. No proporcionamos una herramienta de exportación de datos hoy; hasta que el seguimiento se lance, no afirmaremos un historial exportable."
+        },
+        {
+          "heading": "Qué sucede cuando inicias sesión",
+          "body": "La autenticación es manejada por Supabase Auth. En la superficie de comentarios puedes iniciar sesión con Google o Facebook a través de Supabase OAuth, o participar de forma anónima sin una cuenta. Las identidades anónimas y de OAuth son proveedores separados: iniciar sesión con Google o Facebook cambia tu identidad activa de comentario, no fusiona comentarios anónimos anteriores en esa cuenta. El identificador anónimo se mantiene en tu navegador, no está vinculado criptográficamente a una cuenta del servidor, por lo que no debe tratarse como un límite de seguridad."
+        },
+        {
+          "body": "La página de exploración de películas es la vista más completa de SeeUs: <a href=\"/movies\">explora la demo en vivo</a>."
+        }
+      ]
+    },
+    "roadmap": {
+      "title": "Roadmap de desarrollo",
+      "subtitle": "El roadmap representa nuestra dirección de desarrollo. Los elementos planificados son intenciones, no garantías. Puedes <a href=\"/#roadmap\">ver el roadmap en la página de inicio</a> para la versión visual.",
+      "blocks": [
+        {
+          "heading": "Dónde estamos",
+          "body": "Estamos al inicio de la construcción. La aplicación web está activa con exploración de metadatos de películas y series, comentarios del blog y autenticación. El roadmap de la página de inicio enmarca el resto de 2026 en torno a funciones sociales, móvil y un motor de recomendaciones, con escritorio e integraciones planificadas para 2027. El trimestre actual en la línea de tiempo de la página de inicio es Q2 2026 (Funciones sociales), marcado como en progreso."
+        },
+        {
+          "heading": "Qué se lanzó",
+          "body": "<strong>Q1 2026: Lanzamiento de la plataforma principal.</strong> La aplicación web se lanzó, con las páginas de exploración de películas y series, páginas de detalle, comentarios del blog con identidades anónimas, de Google y de Facebook, y Supabase Auth. La descripción original de Q1 también nombra \"seguimiento básico\" y \"sincronización de listas de seguimiento multiplataforma\"; el código base aún no contiene una lista de seguimiento o superficie de seguimiento, así que solo la mitad publicada del alcance de Q1 se ha lanzado realmente."
+        },
+        {
+          "heading": "Qué sigue",
+          "body": "<strong>Q2 2026: Funciones sociales</strong> es el trimestre actual y está en progreso: listas de amigos, listas de seguimiento compartidas, feeds de actividad e hilos de comentarios. Hoy solo los comentarios del blog están activos; la capa de amigos y listas compartidas no lo está. Más allá de Q2, el roadmap tiene como objetivo <strong>Q3 2026: Apps móviles</strong> y <strong>Q4 2026: Motor de recomendaciones</strong>. Q1 2027 App de escritorio Windows y Q2 2027 API e integraciones aparecen en los datos de locale, pero actualmente no se muestran en la línea de tiempo de la página de inicio, así que los tratamos como etapas de borrador en lugar de planes comprometidos."
+        },
+        {
+          "heading": "Qué cambió desde el plan original",
+          "body": "El cambio más material es que el \"seguimiento básico y sincronización de listas de seguimiento multiplataforma\" señalado en el alcance de Q1 2026 no se lanzó. Elegimos lanzar primero las superficies de exploración pública, detalle, blog y autenticación, y ahora estamos construyendo el seguimiento como parte del trabajo actual de Q2. Las prioridades del roadmap pueden seguir moviéndose a medida que avanza el desarrollo; actualizaremos esta sección cuando cambien las etapas."
+        },
+        {
+          "body": "<a href=\"/blog\">Sigue el progreso -&gt;</a>"
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacidad y seguridad",
+      "subtitle": "La versión corta: no vendemos tus datos personales, no ejecutamos perfilado conductual y no colocamos seguimiento entre sitios. Para el texto legal, lee la <a href=\"/privacy-policy\">Política de privacidad</a> y la <a href=\"/cookies-policy\">Política de cookies</a>.",
+      "blocks": [
+        {
+          "heading": "Qué recolectamos",
+          "body": "Cuando creas una cuenta almacenamos tu correo electrónico y las credenciales cifradas que Supabase Auth usa para autenticarte. Cuando inicias sesión con Google o Facebook, el proveedor OAuth comparte la identidad que necesitamos para reconocerte en la superficie de comentarios; no extraemos tu lista de contactos ni tu feed. En la superficie de comentarios almacenamos tu nombre para mostrar, semilla de avatar, el texto del comentario que escribes, likes y reportes. Los metadatos de películas y series provienen de TMDB y no son creados por ti. Ejecutamos analíticas de GA4 para entender el tráfico agregado; las cookies involucradas se describen en la <a href=\"/cookies-policy\">Política de cookies</a>."
+        },
+        {
+          "heading": "Qué no recolectamos",
+          "body": "No vendemos datos personales. No ejecutamos perfilado conductual ni seguimiento entre sitios. No alojamos, transmitimos ni almacenamos video: SeeUs rastrea solo metadatos. No colocamos publicidad en el sitio. Dado que el seguimiento y las calificaciones personales aún no están lanzados, hoy no recolectamos tu historial de visionado, tu lista de seguimiento ni tus calificaciones."
+        },
+        {
+          "heading": "Cómo se almacenan tus datos",
+          "body": "Los datos de cuenta y comentarios viven en Supabase Postgres, accedidos a través del cliente Supabase JS sobre HTTPS. Las tablas que mantienen contenido creado por usuarios se crean con archivos de migración y Row Level Security cuando aplica. La identidad anónima de comentario es un UUID generado en tu navegador y almacenado en localStorage; no está vinculado criptográficamente a una cuenta del servidor. Iniciar sesión con Google o Facebook cambia tu identidad activa de comentario; no fusiona comentarios anónimos anteriores en esa cuenta."
+        },
+        {
+          "heading": "Cómo puedes salir",
+          "body": "Puedes dejar de usar SeeUs en cualquier momento. La Política de privacidad describe tus derechos: acceso, corrección, eliminación, portabilidad, oposición y revocación de consentimiento, y puedes ejercerlos escribiendo a nuestra dirección de correo electrónico (disponible en la Política de privacidad). No hay un botón de autoservicio \"eliminar mi cuenta\" en el repositorio hoy, y no hay una herramienta de exportación de datos dentro del producto. La eliminación de cuenta se maneja como una solicitud manual a través de ese correo."
+        },
+        {
+          "heading": "Limitaciones conocidas de las que somos honestos",
+          "body": "Tres limitaciones vale la pena nombrar directamente. Primero, el token anónimo de comentario es un UUID en texto plano en localStorage sin vinculación al servidor; cualquiera con acceso a tu navegador puede leerlo, y un almacén limpiado significa una nueva identidad. Segundo, podemos confirmar HTTPS en tránsito, pero no hemos auditado nosotros mismos el cifrado en reposo de Supabase, así que no lo reclamaremos como una implementación de SeeUs. Tercero, no hemos conectado un flujo de autoservicio de eliminación o exportación de cuenta; ambos se rastrean como elementos de trabajo. La sección de <a href=\"/about#about-community\">Comunidad</a> explica dónde publicamos actualizaciones."
+        }
+      ]
+    },
+    "community": {
+      "title": "Comunidad",
+      "subtitle": "SeeUs es pequeño y honesto al respecto. No publicamos conteos de usuarios ni de descargas, y no fingiremos ser una plataforma concurrida cuando no lo somos. Lo que sí tenemos son canales reales y funcionales para feedback e interacción.",
+      "blocks": [
+        {
+          "heading": "Cómo usan las personas SeeUs",
+          "body": "Hoy la app web pública te permite explorar contenido de películas y series, abrir páginas de detalle y leer orientación práctica en nuestro <a href=\"/blog\">blog</a>. El blog es donde publicamos notas de lanzamiento y de progreso, y también es donde vive la superficie de comentarios. Cualquiera puede comentar de forma anónima a través de una identidad generada en el navegador, o con una cuenta iniciada con Google o Facebook. El seguimiento, las listas, las calificaciones y las funciones sociales aún no están lanzados, así que no los describimos aquí."
+        },
+        {
+          "heading": "Cómo contactarnos",
+          "body": "El canal directo principal es el <a href=\"/feedback\">formulario de feedback</a>. Acepta desde bugs y problemas de usabilidad hasta problemas de accesibilidad y preocupaciones de seguridad. No hay un equipo de soporte formal ni un tiempo de respuesta garantizado; si un mensaje necesita una respuesta, enviamos una."
+        },
+        {
+          "heading": "Cómo contribuir",
+          "body": "Por el momento, el feedback es la vía de contribución práctica. No podemos señalar un repositorio público que acepte pull requests aún, así que no reclamamos una comunidad de contribuidores de código abierto. Si encuentras un bug o tienes una idea que te gustaría ver construida, el <a href=\"/feedback\">formulario de feedback</a> es donde ese input aterriza actualmente."
+        },
+        {
+          "heading": "Moderación y reportes",
+          "body": "Para mantener la superficie de comentarios utilizable nos apoyamos en una vía de reportes integrada en el sistema de comentarios. Los comentarios pueden reportarse con una categoría: spam, acoso, lenguaje ofensivo u otro. Esto no es una afirmación de moderación 24/7 o automatizada; es un canal simple para señalar contenido."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "subtitle": "Respuestas directas a las preguntas que más nos hacen. Cuando algo se superpone con otra página, mantenemos la respuesta corta y enlazamos al detalle.",
+      "items": [
+        {
+          "question": "¿SeeUs es gratis?",
+          "answer": "Sí. SeeUs tiene un nivel gratuito que cubre la experiencia de exploración principal. Un nivel Premium está disponible por <a href=\"/#premium\">$9.90 al mes</a>. Actualmente no ofrecemos un plan anual."
+        },
+        {
+          "question": "¿Qué plataformas soporta SeeUs?",
+          "answer": "Los datos del producto declaran actualmente web, Windows y Android como las superficies soportadas; puedes ver el desglose completo en la sección de <a href=\"/#platforms\">plataformas</a> de la página de inicio. Las URLs de tiendas y descargas se cargan desde configuración en runtime en lugar de estar codificadas, y aún no hemos publicado una app para iOS."
+        },
+        {
+          "question": "¿Puedo exportar mis datos?",
+          "answer": "Todavía no. No hay una herramienta de exportación de datos funcional en el producto hoy. La exportación se rastrea como un elemento del roadmap, y lo indicaremos aquí y en la <a href=\"/privacy-policy\">Política de privacidad</a> en el momento en que se lance. No hemos prometido una fecha."
+        },
+        {
+          "question": "¿Venden mis datos?",
+          "answer": "No. No vendemos datos personales, no creamos perfiles conductuales tuyos y no te rastreamos a través de otros sitios. Estos compromisos se exponen en la <a href=\"/privacy-policy\">Política de privacidad</a>."
+        },
+        {
+          "question": "¿Cómo elimino mi cuenta?",
+          "answer": "No hay un botón de autoservicio \"eliminar mi cuenta\" en el producto hoy. La Política de privacidad describe tus derechos de eliminación y una vía manual a través de <a href=\"/privacy-policy\">nuestro contacto de privacidad</a>. Un flujo de autoservicio está en el roadmap."
+        },
+        {
+          "question": "¿Hay una app móvil?",
+          "answer": "Todavía no como un lanzamiento nativo. Android está declarado como superficie soportada en los datos del producto, y el roadmap incluye trabajo de escritorio y móvil, pero no estamos anunciando disponibilidad en tiendas que no podemos señalar. La <a href=\"/#platforms\">sección de plataformas</a> refleja lo que es real hoy."
+        },
+        {
+          "question": "¿Cómo reporto un bug o abuso?",
+          "answer": "Usa el <a href=\"/feedback\">formulario de feedback</a> del producto. Acepta reportes de bugs, problemas de usabilidad y accesibilidad, preocupaciones de seguridad y reportes de contenido para el sistema de comentarios."
+        },
+        {
+          "question": "¿Cómo puedo seguir las actualizaciones de SeeUs?",
+          "answer": "El <a href=\"/blog\">blog</a> es donde publicamos notas de lanzamiento y de progreso. No dependemos de perfiles sociales externos para anunciar cambios, así que el blog es el lugar confiable para mantenerse al día."
+        }
+      ]
+    },
+    "download": {
+      "title": "Prueba SeeUs",
+      "subtitle": "Ya sabes qué es SeeUs, cómo funciona y hacia dónde va. La forma más rápida de juzgarlo es abrirlo y explorar por tu cuenta.",
+      "cta": "Abrir SeeUs"
     }
   },
   "premium": {
@@ -143,7 +397,37 @@
     }
   },
   "footer": {
+    "brandDescription": "Descubre, sigue y comparte tus películas y series favoritas. Tu próxima maratón comienza aquí.",
     "logoAlt": "SeeUs",
+    "navigation": {
+      "heading": "Navegación",
+      "home": "Inicio",
+      "features": "Funciones",
+      "platforms": "Plataformas",
+      "premium": "Premium",
+      "roadmap": "Roadmap"
+    },
+    "platforms": {
+      "heading": "Plataformas",
+      "web": "Aplicación Web",
+      "windows": "Windows",
+      "android": "Android"
+    },
+    "legal": {
+      "heading": "Legal",
+      "privacy": "Política de Privacidad",
+      "about": "Sobre Nosotros",
+      "terms": "Términos del Servicio",
+      "cookies": "Política de Cookies",
+      "feedback": "Comentarios",
+      "backToHome": "Volver al Inicio"
+    },
+    "social": {
+      "twitter": "Twitter",
+      "github": "GitHub",
+      "discord": "Discord",
+      "instagram": "Instagram"
+    },
     "links": {
       "home": "Inicio",
       "movies": "Películas",
@@ -154,13 +438,6 @@
       "terms": "Términos y condiciones",
       "privacy": "Política de privacidade",
       "contact": "Contacto"
-    },
-    "social": {
-      "twitter": "Twitter",
-      "facebook": "Facebook",
-      "instagram": "Instagram",
-      "linkedin": "LinkedIn",
-      "youtube": "YouTube"
     },
     "copyright": "© 2026 SeeUs. Todos los derechos reservados."
   },
@@ -186,6 +463,55 @@
       "windows": "Descargar para Windows",
       "android": "Descargar para Android",
       "comingSoon": "Próximamente"
+    }
+  },
+  "navigation": {
+    "home": "Inicio",
+    "features": "Funciones",
+    "platforms": "Plataformas",
+    "premium": "Premium",
+    "roadmap": "Roadmap",
+    "blog": "Blog",
+    "movies": "Películas",
+    "tvShows": "Series",
+    "about": "Sobre Nosotros",
+    "login": "Iniciar sesión",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "selectLanguage": "Seleccionar idioma",
+    "navigation": "Navegación"
+  },
+  "feedback": {
+    "seo": {
+      "title": "Comentarios | SeeUs",
+      "description": "Envía sugerencias, reporta errores o solicita nuevas funciones para SeeUs."
+    },
+    "title": "Comentarios",
+    "subtitle": "Ayúdanos a mejorar SeeUs. Elige una de las opciones a continuación y envía tus comentarios.",
+    "categories": {
+      "suggestion": "Sugerencias",
+      "bug": "Reportar un Error",
+      "feature": "Solicitar Función"
+    },
+    "form": {
+      "name": "Nombre",
+      "namePlaceholder": "Tu nombre (opcional)",
+      "email": "Correo electrónico",
+      "emailPlaceholder": "tu correo (opcional)",
+      "message": "Mensaje",
+      "submit": "Enviar Comentarios",
+      "submitting": "Enviando...",
+      "submitAnother": "Enviar Otros Comentarios",
+      "placeholders": {
+        "suggestion": "Cuéntanos tu idea...",
+        "bug": "Describe el problema...",
+        "feature": "¿Qué función te gustaría ver?"
+      }
+    },
+    "success": {
+      "title": "¡Gracias!",
+      "message": "Tus comentarios nos ayudan a mejorar SeeUs.",
+      "submitAnother": "Enviar Otros Comentarios"
     }
   }
 }
